@@ -21,7 +21,10 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.ignores.add("README.md");
   eleventyConfig.ignores.add("CLAUDE.md");
 
-  eleventyConfig.addPassthroughCopy("img");
+  // Source files (camera metadata, .xcf) stay in the repo but are not published
+  eleventyConfig.addPassthroughCopy("img", {
+    filter: (file) => !/(^|[\\/])original([\\/]|$)/.test(file),
+  });
   eleventyConfig.addPassthroughCopy("assets/css");
   eleventyConfig.addPassthroughCopy("assets/js");
   eleventyConfig.addPassthroughCopy("manifest-fr.json");

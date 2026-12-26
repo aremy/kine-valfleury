@@ -7,10 +7,10 @@
     "lighthouse": "lhci autorun"
   },
   "dependencies": {
-    "@11ty/eleventy": "^3.0.0"
+    "@11ty/eleventy": "^3.2.0"
   },
   "devDependencies": {
-    "@lhci/cli": "^0.15.1",
-    "sharp": "^0.34.5"
+    "@lhci/cli": "^0.18.0",
+    "sharp": "^0.35.6"
   }
 }
