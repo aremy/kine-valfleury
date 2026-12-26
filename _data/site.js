@@ -67,7 +67,7 @@ module.exports = {
   // Legal notice details: a line is shown only once its value is filled in
   legal: {
     email: "",
-    status: { fr: "", en: "" }, // e.g. "Entreprise individuelle (EI)" / "Sole trader"
+    status: { fr: "Entreprise individuelle (EI)", en: "Sole trader (entreprise individuelle, EI)" },
     siret: "753 959 469 00028",
     rpps: "",
   },
