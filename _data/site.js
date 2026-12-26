@@ -68,7 +68,7 @@ module.exports = {
   legal: {
     email: "",
     status: { fr: "", en: "" }, // e.g. "Entreprise individuelle (EI)" / "Sole trader"
-    siret: "",
+    siret: "753 959 469 00028",
     rpps: "",
   },
   legal_notice: { fr: "Mentions légales", en: "Legal notice" },
