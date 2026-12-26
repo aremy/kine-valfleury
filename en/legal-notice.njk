@@ -1,0 +1,46 @@
+---
+layout: base.njk
+lang: en
+noHero: true
+altUrl: /mentions-legales/
+title: Legal notice
+description: Legal notice for the website of Andreea Almajan, physiotherapist and osteopath in Meudon - publisher, hosting provider and professional rules.
+permalink: /en/legal-notice/
+---
+<main id="main-content" tabindex="-1">
+  <article class="post-wrap">
+    <header class="post-header">
+      <h1 class="post-title">{{ title }}</h1>
+      <p class="post-date">Updated: 26 December 2026</p>
+    </header>
+    <div class="post-body">
+      <h2>Publisher</h2>
+      <ul>
+        <li><strong>Name:</strong> Andreea Almajan</li>
+        <li><strong>Address:</strong> 10 Avenue Louvois, 92190 Meudon, France</li>
+        <li><strong>Phone:</strong> <a href="tel:{{ site.phone_nb_link.en }}">{{ site.phone_nb.en }}</a></li>
+        {% if site.legal.email %}<li><strong>Email:</strong> <a href="mailto:{{ site.legal.email }}">{{ site.legal.email }}</a></li>{% endif %}
+        {% if site.legal.status.en %}<li><strong>Status:</strong> {{ site.legal.status.en }}</li>{% endif %}
+        {% if site.legal.siret %}<li><strong>Business ID (SIRET):</strong> {{ site.legal.siret }}</li>{% endif %}
+        {% if site.legal.rpps %}<li><strong>Health professional ID (RPPS):</strong> {{ site.legal.rpps }}</li>{% endif %}
+        <li><strong>Responsible for publication:</strong> Andreea Almajan</li>
+      </ul>
+
+      <h2>Regulated profession</h2>
+      <ul>
+        <li><strong>Titles:</strong> Masseur-Kinésithérapeute D.E. (physiotherapist), Ostéopathe D.O. (osteopath)</li>
+        <li><strong>Professional body:</strong> <a href="https://www.ordremk.fr" target="_blank" rel="noopener">Ordre des masseurs-kinésithérapeutes</a>, Hauts-de-Seine departmental council.</li>
+        <li><strong>Applicable rules:</strong> French physiotherapists' code of ethics, articles R. 4321-51 et seq. of the public health code, available on <a href="https://www.legifrance.gouv.fr" target="_blank" rel="noopener">Légifrance</a>.</li>
+      </ul>
+
+      <h2>Hosting provider</h2>
+      <p>Amazon Web Services EMEA SARL, 38 avenue John F. Kennedy, L-1855 Luxembourg - <a href="https://aws.amazon.com/contact-us/" target="_blank" rel="noopener">contact the hosting provider</a>.</p>
+
+      <h2>Website content</h2>
+      <p>The articles provide general information and do not replace a consultation. The texts and photos on this website may not be reproduced without permission. The map comes from <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> and its contributors.</p>
+
+      <h2>Personal data</h2>
+      <p>See the <a href="{{ site.privacy_url[lang] }}">{{ site.privacy[lang] }}</a> page.</p>
+    </div>
+  </article>
+</main>

@@ -91,12 +91,13 @@
     </a>
     <div class="map-frame">
       <div class="map-overlay" id="map-overlay" aria-hidden="true"></div>
-      <iframe
-        title="{{ site.getting_there_map[lang] }}"
-        src="https://www.openstreetmap.org/export/embed.html?bbox=2.2370%2C48.8057%2C2.2428%2C48.8096&layer=mapnik&marker=48.8076329%2C2.2399007"
-        loading="lazy"
-        allowfullscreen>
-      </iframe>
+      <!-- boot.js swaps this for the map iframe on click -->
+      <div class="map-placeholder" id="map-placeholder"
+        data-title="{{ site.getting_there_map[lang] }}"
+        data-src="https://www.openstreetmap.org/export/embed.html?bbox=2.2370%2C48.8057%2C2.2428%2C48.8096&layer=mapnik&marker=48.8076329%2C2.2399007">
+        <button type="button" id="map-load" class="btn-filled">{{ site.map_load[lang] }}</button>
+        <p>{{ site.map_notice[lang] }}</p>
+      </div>
     </div>
   </section>
 </main>

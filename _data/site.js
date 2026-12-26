@@ -64,6 +64,31 @@ module.exports = {
   back_to_articles: { fr: "Tous les articles", en: "All articles" },
   no_articles: { fr: "Aucun article pour l'instant.", en: "No articles yet." },
 
+  // Legal notice details: a line is shown only once its value is filled in
+  legal: {
+    email: "",
+    status: { fr: "Entreprise individuelle (EI)", en: "Sole trader (entreprise individuelle, EI)" },
+    siret: "753 959 469 00028",
+    rpps: "",
+  },
+  legal_notice: { fr: "Mentions légales", en: "Legal notice" },
+  legal_notice_url: { fr: "/mentions-legales/", en: "/en/legal-notice/" },
+  privacy: { fr: "Confidentialité et cookies", en: "Privacy and cookies" },
+  privacy_url: { fr: "/confidentialite/", en: "/en/privacy/" },
+  consent_title: { fr: "Cookies de mesure d'audience", en: "Audience measurement cookies" },
+  consent_text: {
+    fr: "Avec votre accord, nous utilisons Google Analytics pour mesurer la fréquentation du site. Votre choix est conservé 6 mois et vous pouvez le modifier à tout moment en bas de page.",
+    en: "With your consent, we use Google Analytics to measure how the website is used. Your choice is kept for 6 months and you can change it at any time at the bottom of the page.",
+  },
+  consent_refuse: { fr: "Refuser", en: "Refuse" },
+  consent_accept: { fr: "Accepter", en: "Accept" },
+  consent_manage: { fr: "Gérer les cookies", en: "Manage cookies" },
+  map_load: { fr: "Afficher la carte", en: "Show the map" },
+  map_notice: {
+    fr: "La carte est fournie par OpenStreetMap, qui recevra votre adresse IP.",
+    en: "The map is provided by OpenStreetMap, which will receive your IP address.",
+  },
+
   manifest: { fr: "/manifest-fr.json", en: "/en/manifest-en.json" },
   language_selection: { fr: "Sélection de Langue", en: "Language Selection" },
   open_map: { fr: "Ouvrir dans OpenStreetMap", en: "Open in OpenStreetMap" },

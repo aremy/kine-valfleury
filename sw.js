@@ -1,11 +1,12 @@
 'use strict';
 
-const CACHE = 'kine-valfleury-v1';
+const CACHE = 'kine-valfleury-v2';
 
 const PRECACHE = [
   '/',
   '/en/',
   '/assets/css/main.css',
+  '/assets/fonts/material-symbols-subset.woff2',
   '/assets/js/main.js',
   '/img/caducee-masseurkine.webp',
   '/img/caducee-transparent.png',
@@ -34,15 +35,18 @@ self.addEventListener('fetch', e => {
   if (request.method !== 'GET') return;
 
   /* Only handle same-origin requests */
-  if (!request.url.startsWith(self.location.origin)) return;
+  if (new URL(request.url).origin !== self.location.origin) return;
 
   if (request.destination === 'document') {
     /* Network-first for HTML: always fresh when online, cached fallback offline */
     e.respondWith(
       fetch(request)
         .then(res => {
-          const clone = res.clone();
-          caches.open(CACHE).then(c => c.put(request, clone));
+          /* Never cache error pages */
+          if (res.ok) {
+            const clone = res.clone();
+            caches.open(CACHE).then(c => c.put(request, clone));
+          }
           return res;
         })
         .catch(() => caches.match(request).then(r => r || caches.match('/')))
