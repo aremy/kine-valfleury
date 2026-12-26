@@ -38,6 +38,7 @@ _includes/
   footer.njk             ← quick links + copyright
   consent.njk            ← cookie consent banner
 confidentialite.njk      ← privacy policy (fr); en/privacy.njk (en)
+mentions-legales.njk     ← legal notice (fr); en/legal-notice.njk (en); details in `site.legal`
 index.njk                ← French page entry  (lang: fr, layout: home.njk)
 en/index.njk             ← English page entry (lang: en, layout: home.njk)
 assets/

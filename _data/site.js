@@ -64,6 +64,15 @@ module.exports = {
   back_to_articles: { fr: "Tous les articles", en: "All articles" },
   no_articles: { fr: "Aucun article pour l'instant.", en: "No articles yet." },
 
+  // Legal notice details: a line is shown only once its value is filled in
+  legal: {
+    email: "",
+    status: { fr: "", en: "" }, // e.g. "Entreprise individuelle (EI)" / "Sole trader"
+    siret: "",
+    rpps: "",
+  },
+  legal_notice: { fr: "Mentions légales", en: "Legal notice" },
+  legal_notice_url: { fr: "/mentions-legales/", en: "/en/legal-notice/" },
   privacy: { fr: "Confidentialité et cookies", en: "Privacy and cookies" },
   privacy_url: { fr: "/confidentialite/", en: "/en/privacy/" },
   consent_title: { fr: "Cookies de mesure d'audience", en: "Audience measurement cookies" },

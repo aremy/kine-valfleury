@@ -1,0 +1,46 @@
+---
+layout: base.njk
+lang: fr
+noHero: true
+altUrl: /en/legal-notice/
+title: Mentions légales
+description: Mentions légales du site du cabinet d'Andreea Almajan, kinésithérapeute et ostéopathe à Meudon - éditeur, hébergeur et règles professionnelles.
+permalink: /mentions-legales/
+---
+<main id="main-content" tabindex="-1">
+  <article class="post-wrap">
+    <header class="post-header">
+      <h1 class="post-title">{{ title }}</h1>
+      <p class="post-date">Mise à jour : 26 décembre 2026</p>
+    </header>
+    <div class="post-body">
+      <h2>Éditeur du site</h2>
+      <ul>
+        <li><strong>Nom :</strong> Andreea Almajan</li>
+        <li><strong>Adresse :</strong> 10 Avenue Louvois, 92190 Meudon</li>
+        <li><strong>Téléphone :</strong> <a href="tel:{{ site.phone_nb_link.fr }}">{{ site.phone_nb.fr }}</a></li>
+        {% if site.legal.email %}<li><strong>E-mail :</strong> <a href="mailto:{{ site.legal.email }}">{{ site.legal.email }}</a></li>{% endif %}
+        {% if site.legal.status.fr %}<li><strong>Statut :</strong> {{ site.legal.status.fr }}</li>{% endif %}
+        {% if site.legal.siret %}<li><strong>SIRET :</strong> {{ site.legal.siret }}</li>{% endif %}
+        {% if site.legal.rpps %}<li><strong>RPPS :</strong> {{ site.legal.rpps }}</li>{% endif %}
+        <li><strong>Direction de la publication :</strong> Andreea Almajan</li>
+      </ul>
+
+      <h2>Profession réglementée</h2>
+      <ul>
+        <li><strong>Titres :</strong> Masseur-Kinésithérapeute D.E., Ostéopathe D.O.</li>
+        <li><strong>Ordre professionnel :</strong> <a href="https://www.ordremk.fr" target="_blank" rel="noopener">Ordre des masseurs-kinésithérapeutes</a>, conseil départemental des Hauts-de-Seine.</li>
+        <li><strong>Règles applicables :</strong> code de déontologie des masseurs-kinésithérapeutes, articles R. 4321-51 et suivants du code de la santé publique, consultables sur <a href="https://www.legifrance.gouv.fr" target="_blank" rel="noopener">Légifrance</a>.</li>
+      </ul>
+
+      <h2>Hébergeur</h2>
+      <p>Amazon Web Services EMEA SARL, 38 avenue John F. Kennedy, L-1855 Luxembourg - <a href="https://aws.amazon.com/fr/contact-us/" target="_blank" rel="noopener">contacter l'hébergeur</a>.</p>
+
+      <h2>Contenu du site</h2>
+      <p>Les articles donnent des informations générales et ne remplacent pas une consultation. Les textes et les photos du site ne peuvent pas être reproduits sans autorisation. La carte provient d'<a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> et de ses contributeurs.</p>
+
+      <h2>Données personnelles</h2>
+      <p>Voir la page <a href="{{ site.privacy_url[lang] }}">{{ site.privacy[lang] }}</a>.</p>
+    </div>
+  </article>
+</main>
