@@ -117,6 +117,10 @@ address { font-style: normal; }
   font-weight: normal;
   font-style: normal;
   font-size: 24px;
+  /* Icon names are long words until the font loads: keep the final size from the start */
+  width: 1em;
+  height: 1em;
+  overflow: hidden;
   letter-spacing: normal;
   text-transform: none;
   display: inline-block;
@@ -281,8 +285,12 @@ address { font-style: normal; }
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  background: url('/img/bg-banner.webp') center / cover no-repeat;
+  background: url('/img/bg-hero.webp') center / cover no-repeat;
   overflow: hidden;
+}
+/* Keep this media query in step with the preloads in head.njk */
+@media (max-width: 600px) and (orientation: portrait) {
+  .hero { background-image: url('/img/bg-hero-mobile.webp'); }
 }
 /* Parallax only on true-hover (pointer) devices - iOS bug workaround */
 @media (hover: hover) and (pointer: fine) {

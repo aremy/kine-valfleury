@@ -101,7 +101,7 @@ The CSS uses MD3 (Material Design 3) design tokens as CSS custom properties:
 | `--md-surface` | `#ffffff` | Cards |
 | `--md-surface-variant` | `#dbe4e6` | Contact section background |
 
-Hero overlay colour: `rgba(0, 70, 83, .82)` over the `bg-banner.webp` image.
+Hero overlay colour: `rgba(0, 70, 83, .82)` over `bg-hero.webp` (`bg-hero-mobile.webp` on portrait phones), made from `img/original/bg-banner.jpg`.
 
 ## AWS infrastructure
 
@@ -132,7 +132,10 @@ Edit `_data/site.js` - update the `fr` and `en` values for the relevant key.
 `_data/site.js` → `phone_nb`, `phone_nb_link`, `physiotherapy_address`.
 
 **Update images:**
-Replace files in `/img/` (keep WebP format, same filenames).
+Add the WebP file in `/img/` under a new filename and update its references (images are cached for a year).
+
+**Shorten a long article title for Google:**
+Add `seoTitle` to the post front matter (aim for 40 characters, the site name is appended).
 
 **Tweak colours / spacing:**
 `assets/css/main.css` - look for the `:root { }` block at the top for MD3 tokens.

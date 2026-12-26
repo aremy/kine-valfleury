@@ -5,7 +5,7 @@
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
-  <title>{% if title %}{{ title }} — Kine Val Fleury{% else %}{{ site.title[lang] }}{% endif %}</title>
+  <title>{% if title %}{{ seoTitle or title }} — Kine Val Fleury{% else %}{{ site.title[lang] }}{% endif %}</title>
   <meta name="description" content="{{ description or site.description[lang] }}">
   <meta name="keywords" content="{{ site.keywords[lang] }}">
   <meta name="theme-color" content="#006874">
@@ -39,7 +39,10 @@
   <link rel="manifest" href="{{ site.manifest[lang] }}">
 
   <!-- Critical resource hints -->
-  <link rel="preload" as="image" href="/img/bg-banner.webp" fetchpriority="high">
+  {% if not noHero %}
+  <link rel="preload" as="image" href="/img/bg-hero-mobile.webp" fetchpriority="high" media="(max-width: 600px) and (orientation: portrait)">
+  <link rel="preload" as="image" href="/img/bg-hero.webp" fetchpriority="high" media="not all and (max-width: 600px) and (orientation: portrait)">
+  {% endif %}
 
   <style>{% inlineCSS %}</style>
 

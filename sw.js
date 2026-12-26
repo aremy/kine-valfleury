@@ -1,16 +1,14 @@
 'use strict';
 
-const CACHE = 'kine-valfleury-v2';
+const CACHE = 'kine-valfleury-v3';
 
+/* Scripts (versioned URLs) and the hero image are cached on first use instead */
 const PRECACHE = [
   '/',
   '/en/',
-  '/assets/css/main.css',
   '/assets/fonts/material-symbols-subset.woff2',
-  '/assets/js/main.js',
   '/img/caducee-masseurkine.webp',
   '/img/caducee-transparent.png',
-  '/img/bg-banner.webp',
   '/img/waitingroom.webp',
 ];
 
