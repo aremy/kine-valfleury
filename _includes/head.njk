@@ -1,7 +1,7 @@
 <head>
   <meta charset="utf-8">
   <!-- S3 can't send security headers, so the policy lives here. New external services must be added to it. -->
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://*.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; frame-src https://www.openstreetmap.org; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://*.googletagmanager.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; frame-src https://www.openstreetmap.org; object-src 'none'; base-uri 'none'; form-action 'none'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
@@ -39,21 +39,9 @@
   <link rel="manifest" href="{{ site.manifest[lang] }}">
 
   <!-- Critical resource hints -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preconnect" href="https://www.googletagmanager.com">
   <link rel="preload" as="image" href="/img/bg-banner.webp" fetchpriority="high">
 
   <style>{% inlineCSS %}</style>
-
-  <!-- Material Symbols - loaded async to avoid render blocking -->
-  <link rel="preload" id="icon-font"
-        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,0,0&display=swap"
-        as="style">
-  <noscript>
-    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,0,0&display=swap"
-          rel="stylesheet">
-  </noscript>
 
   <!-- Structured data: MedicalBusiness (more specific than LocalBusiness) -->
   <script type="application/ld+json">
@@ -123,6 +111,6 @@
   </script>
   {% endif %}
 
-  <!-- Icon font, Google Analytics, service worker -->
-  <script src="/assets/js/boot.js" data-ga-id="{{ site.ga4_id }}" defer></script>
+  <!-- Consent, Google Analytics (after consent only), map, service worker -->
+  <script src="/assets/js/boot.js?v={% assetHash "assets/js/boot.js" %}" data-ga-id="{{ site.ga4_id }}" defer></script>
 </head>

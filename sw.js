@@ -6,7 +6,7 @@ const PRECACHE = [
   '/',
   '/en/',
   '/assets/css/main.css',
-  '/assets/js/boot.js',
+  '/assets/fonts/material-symbols-subset.woff2',
   '/assets/js/main.js',
   '/img/caducee-masseurkine.webp',
   '/img/caducee-transparent.png',

@@ -37,6 +37,8 @@
 
   </div>
   <div class="footer__bottom">
+    <a href="{{ site.privacy_url[lang] }}">{{ site.privacy[lang] }}</a>
+    <button type="button" data-consent-open>{{ site.consent_manage[lang] }}</button>
     <a href="/{{ site.altpath[lang] }}" aria-label="{{ site.altlang[lang] | upper }} – {{ site.language_selection[lang] }}">{{ site.altlang[lang] | upper }}</a>
   </div>
 </footer>

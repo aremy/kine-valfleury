@@ -13,13 +13,13 @@ Two-language (French + English), single-page layout, zero CMS.
 | SSG | Eleventy (11ty) v3 |
 | Templates | Nunjucks (.njk) |
 | CSS | Plain CSS - Material Design 3 tokens + custom components |
-| Icons | Material Symbols Rounded (Google Fonts CDN) |
+| Icons | Material Symbols Rounded (self-hosted subset in `assets/fonts/`) |
 | JS | Vanilla JS (App Bar scroll, carousel, mobile menu, GA4 tracking) |
 | Build | GitHub Actions → `npm ci && npm run build` (no Docker, no Ruby) |
 | Deploy | `deploy.sh` → AWS S3 `kine-valfleury.fr` (eu-west-2) via `aws s3 sync` |
 | Auth | AWS OIDC role (`git-action-deployment-user`) |
-| Analytics | GA4 `G-QQ2J1J39T6` |
-| Map | OpenStreetMap embed (free, no API key, GDPR-friendly) |
+| Analytics | GA4 `G-QQ2J1J39T6`, loaded only after consent |
+| Map | OpenStreetMap embed (free, no API key), loaded on click |
 
 ## File structure
 
@@ -36,11 +36,13 @@ _includes/
   header.njk             ← Top App Bar (nav) + Hero section
   sections.njk           ← main page sections: Practice carousel, Contact, Map
   footer.njk             ← quick links + copyright
+  consent.njk            ← cookie consent banner
+confidentialite.njk      ← privacy policy (fr); en/privacy.njk (en)
 index.njk                ← French page entry  (lang: fr, layout: home.njk)
 en/index.njk             ← English page entry (lang: en, layout: home.njk)
 assets/
   css/main.css           ← MD3 design system CSS (no preprocessor)
-  js/boot.js             ← Icon font, GA4 loader, service worker registration
+  js/boot.js             ← Cookie consent, GA4 loader, map loader, service worker registration
   js/main.js             ← App Bar scroll, carousel, mobile menu, GA4
 manifest-fr.json         ← PWA manifest French
 en/manifest-en.json      ← PWA manifest English
@@ -114,6 +116,8 @@ Hero overlay colour: `rgba(0, 70, 83, .82)` over the `bg-banner.webp` image.
 - The `sitemaps.xml.njk` front matter has `permalink: /sitemaps.xml` so Eleventy outputs it as XML
 - The carousel uses CSS scroll-snap + vanilla JS (no external library)
 - Content-Security-Policy is a `<meta>` in `head.njk`: no inline scripts or `on*=` handlers, and any new external service must be added to it
+- **CNIL/GDPR:** no third party may be contacted before the visitor agrees (no CDN, no preconnect). "Refuser" and "Accepter" must look identical. Any new tracker or service must also be described in both privacy pages
+- The icon font only holds the icons in use. To add one, download a new subset with `icon_names=` from the Google Fonts CSS API, under a new file name (assets are cached for a year), and update `main.css` and `sw.js`
 - Images in `/img/original/` are source files (not published) - web-ready ones are at `/img/`
 - PWA manifests are static JSON files passthrough-copied by Eleventy
 - Old Jekyll files (Gemfile, `_config.yml`, `_sass/`) have been removed

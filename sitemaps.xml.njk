@@ -26,6 +26,16 @@ eleventyExcludeFromCollections: true
     <xhtml:link rel="alternate" hreflang="fr" href="{{ site.url }}/blog/" />
     <xhtml:link rel="alternate" hreflang="en" href="{{ site.url }}/en/blog/" />
   </url>
+  <url>
+    <loc>{{ site.url }}/confidentialite/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="{{ site.url }}/confidentialite/" />
+    <xhtml:link rel="alternate" hreflang="en" href="{{ site.url }}/en/privacy/" />
+  </url>
+  <url>
+    <loc>{{ site.url }}/en/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="{{ site.url }}/confidentialite/" />
+    <xhtml:link rel="alternate" hreflang="en" href="{{ site.url }}/en/privacy/" />
+  </url>
   {%- for post in collections.post %}
   {%- if post.data.lang == 'fr' %}
   <url>

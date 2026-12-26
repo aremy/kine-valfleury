@@ -1,0 +1,13 @@
+<section id="consent" class="consent" role="region" aria-labelledby="consent-title" tabindex="-1" hidden>
+  <div class="consent__inner">
+    <div class="consent__text">
+      <h2 id="consent-title" class="consent__title">{{ site.consent_title[lang] }}</h2>
+      <p>{{ site.consent_text[lang] }} <a href="{{ site.privacy_url[lang] }}">{{ site.privacy[lang] }}</a></p>
+    </div>
+    <!-- CNIL: refusing must be as easy and as visible as accepting. Keep both buttons identical. -->
+    <div class="consent__actions">
+      <button type="button" id="consent-refuse" class="btn-outlined">{{ site.consent_refuse[lang] }}</button>
+      <button type="button" id="consent-accept" class="btn-outlined">{{ site.consent_accept[lang] }}</button>
+    </div>
+  </div>
+</section>
