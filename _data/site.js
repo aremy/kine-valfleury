@@ -53,7 +53,7 @@ module.exports = {
 
   quick_links: { fr: "Liens Rapides", en: "Quick Links" },
   mk_order: {
-    fr: "Ordre des Masseur-Kinésithérapeutes",
+    fr: "Ordre des Masseurs-Kinésithérapeutes",
     en: "Order of Physiotherapists (french)",
   },
 

@@ -1,5 +1,6 @@
 ---
 title: "La PCP Therapy (Pression Continue Profonde) : une technique proposée au cabinet"
+seoTitle: "PCP Therapy : pression continue profonde"
 description: "Tendinopathies, douleurs rachidiennes, fibromyalgie... découvrez la PCP Therapy, une technique de pression continue profonde désormais proposée au cabinet."
 date: 2026-07-17
 altUrl: /en/blog/pcp-therapy/

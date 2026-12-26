@@ -2,7 +2,7 @@
 set -e
 
 # The sync below uses --delete: never run it on a missing or incomplete build
-for f in index.html en/index.html sw.js assets/js/main.js img/bg-banner.webp; do
+for f in index.html en/index.html sw.js assets/js/main.js img/bg-hero.webp; do
   if [ ! -s "_site/$f" ]; then
     echo "Incomplete build: _site/$f is missing. Nothing was deployed." >&2
     exit 1

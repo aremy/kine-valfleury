@@ -1,5 +1,6 @@
 ---
 title: "PCP Therapy (Deep Continuous Pressure): a technique now offered at the practice"
+seoTitle: "PCP Therapy: deep continuous pressure"
 description: "Tendinopathies, spinal pain, fibromyalgia... discover PCP Therapy, a deep continuous pressure technique now available at the practice."
 date: 2026-07-17
 altUrl: /blog/pcp-therapy-pression-continue-profonde/
