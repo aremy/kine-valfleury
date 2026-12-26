@@ -108,7 +108,7 @@ Hero overlay colour: `rgba(0, 70, 83, .82)` over the `bg-banner.webp` image.
 - S3 bucket: `kine-valfleury.fr`
 - Region: `eu-west-2` (London)
 - IAM role assumed via GitHub OIDC (no long-lived secrets)
-- No CloudFront yet - S3 website endpoint serves directly (future improvement)
+- CloudFront serves the site in front of S3
 
 ## Key things to know
 
