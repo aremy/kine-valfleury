@@ -13,3 +13,6 @@ updates:
     directory: "/" # Workflows in .github/workflows
     schedule:
       interval: "weekly"
+    groups:
+      github-actions: # One PR for all actions
+        patterns: ["*"]
