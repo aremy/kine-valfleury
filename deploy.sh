@@ -25,6 +25,7 @@ aws s3 sync _site/ "$BUCKET/" \
   --delete \
   --exclude "*.html" \
   --exclude "*.js" \
+  --exclude ".htaccess" \
   --cache-control "max-age=31536000,immutable"
 
 # JS files - 1-year cache (except sw.js handled separately below)

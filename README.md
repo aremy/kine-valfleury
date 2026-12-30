@@ -45,6 +45,24 @@ npm run build
 - Re-uploads CSS and JS gzip-compressed
 - Runs a CloudFront invalidation if `CF_DISTRIBUTION_ID` is set
 
+### Migration to OVH (in progress)
+
+AWS still serves the live site. The `deploy-ovh` job also uploads it to the free OVH hosting,
+over SFTP, once these are set in GitHub (Settings → Secrets and variables → Actions):
+
+| Name | Type | Value |
+| --- | --- | --- |
+| `OVH_HOST` | Variable | SFTP server shown in the OVH control panel |
+| `OVH_USER` | Variable | SFTP login |
+| `OVH_PASSWORD` | Secret | SFTP password |
+| `OVH_KNOWN_HOSTS` | Variable | Server key: leave it out for the first run, which stops and prints it |
+
+`.htaccess` holds the redirects, cache and security headers for OVH.
+
+At the DNS switch: point `kine-valfleury.fr` and `www` to OVH (leave the MX records alone),
+check that the certificate is issued, and update the hosting provider in the legal notice and
+privacy pages (fr + en). Then remove the `deploy` job, `deploy.sh` and the AWS resources.
+
 ## i18n
 
 All UI strings live in `_data/site.js` as `{ key: { fr: "...", en: "..." } }`.

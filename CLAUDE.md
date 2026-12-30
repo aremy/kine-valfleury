@@ -49,6 +49,8 @@ manifest-fr.json         ← PWA manifest French
 en/manifest-en.json      ← PWA manifest English
 sitemaps.xml.njk         ← Sitemap (outputs /sitemaps.xml via permalink)
 deploy.sh                ← aws s3 sync + gzip CSS/JS upload
+deploy-ovh.sh            ← SFTP upload to OVH (migration in progress, see README)
+.htaccess                ← redirects, cache and headers on OVH (ignored by AWS)
 .github/workflows/deploy.yml  ← CI: Node 22 → npm ci → build → deploy (master only)
 img/                     ← images (WebP + PNG, pre-optimised, not managed by Eleventy)
 ```
